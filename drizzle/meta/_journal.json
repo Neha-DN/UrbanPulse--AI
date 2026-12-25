@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797691000000,
+      "tag": "0000_init_urbanpulse",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797694800000,
+      "tag": "0001_native_auth",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797698400000,
+      "tag": "0002_hybrid_google_auth",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1797702000000,
+      "tag": "0003_facility_details_and_constraints",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1797705600000,
+      "tag": "0004_platform_upgrades",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1797709200000,
+      "tag": "0005_road_impact_tracker",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1797712800000,
+      "tag": "0006_google_password_setup",
+      "breakpoints": true
+    }
+  ]
+}

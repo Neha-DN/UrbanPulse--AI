@@ -1,0 +1,6 @@
+{
+  "name": "UrbanPulse AI",
+  "description": "AI-powered urban intelligence and smart waste management platform for civic issue detection, tracking, SLA escalation, facility matching, and end-to-end recovery.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

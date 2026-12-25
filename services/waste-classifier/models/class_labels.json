@@ -1,0 +1,26 @@
+{
+  "model_name": "MobileNetV3-Small",
+  "model_version": "mobilenet_v3_small_urbanpulse_v1.0",
+  "num_classes": 8,
+  "classes": [
+    "ORGANIC",
+    "PLASTIC",
+    "PAPER",
+    "METAL",
+    "GLASS",
+    "TEXTILE",
+    "E_WASTE",
+    "RESIDUAL"
+  ],
+  "index_to_label": {
+    "0": "ORGANIC",
+    "1": "PLASTIC",
+    "2": "PAPER",
+    "3": "METAL",
+    "4": "GLASS",
+    "5": "TEXTILE",
+    "6": "E_WASTE",
+    "7": "RESIDUAL"
+  },
+  "manual_other_excluded": true
+}
