@@ -476,9 +476,7 @@ router.post('/', requireAuthToken, requireAppUser, async (req: AuthenticatedRequ
     const now = new Date();
     const slaDeadlineAt = new Date(now.getTime() + targetHours * 3600 * 1000);
     const trackingCode = `UP-${now.getFullYear()}-${crypto.randomBytes(3).toString('hex').toUpperCase()}`;
-
     const modelStatus = getModelAvailability().find((m) => m.domain === 'CIVIC_ISSUE_DETECTION');
-
     const created = await db.transaction(async (tx) => {
       const [row] = await tx
         .insert(complaints)
